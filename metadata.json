@@ -1,0 +1,5 @@
+{
+  "name": "SyncBoard",
+  "description": "A no-login, volatile shared clipboard application. Create a room, share the link or QR code, and collaborate on text in real-time.",
+  "requestFramePermissions": []
+}
